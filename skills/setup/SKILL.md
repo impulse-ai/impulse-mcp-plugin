@@ -18,7 +18,7 @@ Walk the user through these steps:
    name like "Claude Code".
 3. **Configure the plugin** with that key:
    ```
-   /plugin configure impulse-mcp-plugin
+   /plugin configure impulse
    ```
    Paste the key into the `api_key` field when prompted. It's stored in the
    OS keychain (or `~/.claude/.credentials.json` if no keychain is
@@ -26,7 +26,7 @@ Walk the user through these steps:
 4. **Verify it worked** by calling `impulse_auth_status`. A successful
    response shows `mode=authenticated` and `auth_source=api_key`. If it
    still shows `mode=guest` or an error, the key wasn't picked up - re-run
-   `/plugin configure impulse-mcp-plugin` and confirm there's no leading/
+   `/plugin configure impulse` and confirm there's no leading/
    trailing whitespace in the pasted key.
 
 Once authenticated, the user can start with `impulse_chat` to describe what

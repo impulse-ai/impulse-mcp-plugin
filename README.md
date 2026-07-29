@@ -12,7 +12,7 @@ needed.
 
 ```
 /plugin marketplace add anthropics/claude-plugins-community
-/plugin install impulse-mcp-plugin@claude-community
+/plugin install impulse@claude-community
 ```
 
 When prompted, you can leave the Impulse Gateway URL at its default. You'll
@@ -26,7 +26,7 @@ mode. After installing:
 
 1. Sign up or log in at <https://app.impulselabs.ai>.
 2. Create an API key at <https://app.impulselabs.ai/api-keys>.
-3. Run `/plugin configure impulse-mcp-plugin` and paste the key in.
+3. Run `/plugin configure impulse` and paste the key in.
 4. Ask Claude to call `impulse_auth_status` to confirm - it should show
    `mode=authenticated`.
 
