@@ -1,5 +1,5 @@
 {
-  "name": "impulse-mcp-plugin",
+  "name": "impulse",
   "description": "Train, deploy, and predict with Impulse ML models directly from Claude Code and Cowork.",
   "version": "1.0.0",
   "author": {
