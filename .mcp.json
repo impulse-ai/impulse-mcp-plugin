@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "impulse": {
+      "type": "http",
+      "url": "${user_config.gateway_url}/api/mcp-http",
+      "headers": {
+        "x-api-key": "${user_config.api_key}",
+        "x-impulse-client-surface": "claude_code"
+      }
+    }
+  }
+}
