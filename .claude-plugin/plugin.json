@@ -9,6 +9,7 @@
   "homepage": "https://impulselabs.ai",
   "repository": "https://github.com/impulse-ai/impulse-mcp-plugin",
   "license": "MIT",
+  "privacy": "https://www.impulselabs.ai/privacy-policy",
   "userConfig": {
     "gateway_url": {
       "type": "string",
@@ -20,7 +21,7 @@
     "api_key": {
       "type": "string",
       "title": "Impulse API Key (optional)",
-      "description": "Create one at impulselabs.ai. Without it, Impulse tools will return an auth-required error on first use - the setup skill walks you through getting one.",
+      "description": "Optional. Claude will prompt you to sign in via your browser (OAuth) the first time an Impulse tool needs authenticated access - no key required. Set this only if you'd rather authenticate with a static key instead.",
       "required": false,
       "sensitive": true
     }
