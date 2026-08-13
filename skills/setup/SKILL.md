@@ -1,16 +1,17 @@
 ---
-description: Walk the user through setting up their Impulse API key so Impulse MCP tools work. Use this when the user first installs the plugin, asks how to set up Impulse, or when an Impulse tool call fails with an auth-required/401 error.
+description: Walk the user through authenticating with Impulse so Impulse MCP tools work. Use this when the user first installs the plugin, asks how to set up Impulse, or when an Impulse tool call fails with an auth-required/401 error.
 ---
 
 # Impulse setup
 
-Impulse's hosted gateway requires an API key for every tool call, including
-`impulse_auth_status` and `tools/list` - there is no guest/browse-only mode
-in production. If you see an `auth_required` or `invalid_token` error from
-any `impulse_*` tool, the user needs to complete this setup before anything
-else will work.
+Impulse authenticates via OAuth by default - no API key required. If you see
+an `auth_required` or `invalid_token` error from any `impulse_*` tool,
+Claude should prompt the user to sign in through their browser as part of
+the tool call. Have them approve access there; once they're back, retry the
+tool call.
 
-Walk the user through these steps:
+If OAuth isn't available in this environment, or the user prefers a static
+key, walk them through this instead:
 
 1. **Sign up or log in** at <https://app.impulselabs.ai> if they don't
    already have an Impulse account.
@@ -24,10 +25,10 @@ Walk the user through these steps:
    OS keychain (or `~/.claude/.credentials.json` if no keychain is
    available), never written to a plain config file.
 4. **Verify it worked** by calling `impulse_auth_status`. A successful
-   response shows `mode=authenticated` and `auth_source=api_key`. If it
-   still shows `mode=guest` or an error, the key wasn't picked up - re-run
-   `/plugin configure impulse` and confirm there's no leading/
-   trailing whitespace in the pasted key.
+   response shows `mode=authenticated` (`auth_source=api_key` or
+   `auth_source=bearer token`). If it still shows `mode=guest` or an error,
+   the key wasn't picked up - re-run `/plugin configure impulse` and confirm
+   there's no leading/trailing whitespace in the pasted key.
 
 Once authenticated, the user can start with `impulse_chat` to describe what
 they want to build (train a model, run a prediction, etc.) - Impulse trains

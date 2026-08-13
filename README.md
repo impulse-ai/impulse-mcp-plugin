@@ -15,29 +15,30 @@ needed.
 /plugin install impulse@claude-community
 ```
 
-When prompted, you can leave the Impulse Gateway URL at its default. You'll
-also be asked for an Impulse API key - see [Setup](#setup) below if you
-don't have one yet.
+When prompted, you can leave the Impulse Gateway URL and API key fields at
+their defaults - see [Setup](#setup) below for how authentication works.
 
 ## Setup
 
-Impulse requires an API key for every tool call - there's no guest/browse
-mode. After installing:
+Impulse authenticates via OAuth by default - no API key required. The first
+time Claude calls an Impulse tool that needs authenticated access, it opens
+your browser to sign in (or sign up) with Impulse; approve access and you're
+authenticated from then on.
+
+If you'd rather use a static API key instead of OAuth:
 
 1. Sign up or log in at <https://app.impulselabs.ai>.
 2. Create an API key at <https://app.impulselabs.ai/api-keys>.
 3. Run `/plugin configure impulse` and paste the key in.
-4. Ask Claude to call `impulse_auth_status` to confirm - it should show
-   `mode=authenticated`.
 
-The bundled setup skill walks through this automatically if Claude sees an
-auth-required error from an Impulse tool.
+Either way, ask Claude to call `impulse_auth_status` to confirm - it should
+show `mode=authenticated`.
 
 ## What you can do
 
 - `impulse_chat` - describe what you want to build; Impulse trains through
   its own pipeline rather than local scripts.
-- `impulse_dataset_upload_file` - upload a local dataset by path.
+- `impulse_dataset_upload_base64` - upload a dataset.
 - `impulse_session_snapshot` / `impulse_session_wait` - check on a running
   session without resending your prompt.
 - `impulse_session_artifacts` - list and download trained models,
@@ -46,6 +47,16 @@ auth-required error from an Impulse tool.
   and run predictions against it.
 - `impulse_usage_summary` / `impulse_billing_status` - check usage and plan
   status.
+
+## Privacy
+
+This plugin sends your prompts, dataset content, and tool-call data to
+Impulse's hosted gateway (`https://api.impulselabs.ai`) to run the requested
+training, deployment, and prediction workflows. Authentication (OAuth token
+or API key) is sent to Impulse on each request and isn't shared with
+Anthropic or any other third party. See the
+[Impulse Privacy Policy](https://www.impulselabs.ai/privacy-policy) for
+details on what's collected and how it's used.
 
 ## Support
 
