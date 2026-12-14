@@ -1,0 +1,16 @@
+{
+  "name": "impulse-ai",
+  "description": "Impulse plugins for Claude Code: train, validate and deploy tabular ML models through the Impulse MCP.",
+  "owner": {
+    "name": "Impulse AI",
+    "url": "https://www.impulselabs.ai/"
+  },
+  "plugins": [
+    {
+      "name": "impulse",
+      "source": "./",
+      "description": "Train and validate tabular ML models with Impulse.",
+      "version": "1.4.6"
+    }
+  ]
+}

@@ -1,29 +1,11 @@
 {
   "name": "impulse",
-  "description": "Train, deploy, and predict with Impulse ML models directly from Claude Code and Cowork.",
-  "version": "1.0.0",
+  "version": "1.4.6",
+  "description": "Train and validate tabular ML models with Impulse.",
   "author": {
-    "name": "Impulse Labs",
-    "url": "https://impulselabs.ai"
+    "name": "Impulse",
+    "url": "https://www.impulselabs.ai/"
   },
-  "homepage": "https://impulselabs.ai",
-  "repository": "https://github.com/impulse-ai/impulse-mcp-plugin",
-  "license": "MIT",
-  "privacy": "https://www.impulselabs.ai/privacy-policy",
-  "userConfig": {
-    "gateway_url": {
-      "type": "string",
-      "title": "Impulse Gateway URL",
-      "description": "The Impulse gateway to connect to. Defaults to our hosted production environment; override only if you're running your own gateway.",
-      "required": true,
-      "default": "https://api.impulselabs.ai"
-    },
-    "api_key": {
-      "type": "string",
-      "title": "Impulse API Key (optional)",
-      "description": "Optional. Claude will prompt you to sign in via your browser (OAuth) the first time an Impulse tool needs authenticated access - no key required. Set this only if you'd rather authenticate with a static key instead.",
-      "required": false,
-      "sensitive": true
-    }
-  }
+  "homepage": "https://app.impulselabs.ai/agent-setup",
+  "icon": "./assets/impulse.png"
 }
