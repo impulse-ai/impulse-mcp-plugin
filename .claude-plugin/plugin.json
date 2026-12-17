@@ -1,5 +1,6 @@
 {
   "name": "impulse",
+  "displayName": "Impulse AI",
   "version": "1.4.6",
   "description": "Train and validate tabular ML models with Impulse.",
   "author": {
@@ -7,5 +8,20 @@
     "url": "https://www.impulselabs.ai/"
   },
   "homepage": "https://app.impulselabs.ai/agent-setup",
+  "repository": "https://github.com/impulse-ai/impulse-mcp-plugin",
+  "documentationUrl": "https://docs.impulselabs.ai",
+  "supportUrl": "mailto:hey@impulselabs.ai",
+  "privacyPolicyUrl": "https://www.impulselabs.ai/privacy-policy",
+  "termsOfServiceUrl": "https://www.impulselabs.ai/terms",
+  "license": "MIT",
+  "keywords": [
+    "machine learning",
+    "prediction",
+    "forecasting",
+    "model training",
+    "model deployment",
+    "data science",
+    "tabular data"
+  ],
   "icon": "./assets/impulse.png"
 }
