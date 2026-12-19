@@ -10,7 +10,7 @@
       "name": "impulse",
       "source": "./",
       "description": "Train and validate tabular ML models with Impulse.",
-      "version": "1.4.6"
+      "version": "1.4.7"
     }
   ]
 }

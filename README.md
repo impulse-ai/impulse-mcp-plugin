@@ -7,11 +7,11 @@ Inspect datasets, train and evaluate tabular models, and review saved results. U
 From the folder containing the reviewed standalone ZIP, extract it into a fresh directory and load the plugin for this Claude Code session.
 
 ```sh
-unzip impulse-claude-1.4.6.zip -d impulse-claude-1.4.6
-claude --plugin-dir ./impulse-claude-1.4.6
+unzip impulse-claude-1.4.7.zip -d impulse-claude-1.4.7
+claude --plugin-dir ./impulse-claude-1.4.7
 ```
 
-After version 1.4.6 is released from the dedicated public repository as a Claude Code marketplace, run this inside Claude Code 2.1.275 or later.
+After version 1.4.7 is released from the dedicated public repository as a Claude Code marketplace, run this inside Claude Code 2.1.275 or later.
 
 ```text
 /plugin install impulse --marketplace impulse-ai/impulse-mcp-plugin
